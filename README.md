@@ -28,19 +28,14 @@ Open <http://localhost:3000>.
 
 ### Vercel (recommended, 1 minute)
 
-1. Push this repository to GitHub (or use it directly if it already is).
-2. Go to [vercel.com/new](https://vercel.com/new) and import the repo.
-3. Click **Deploy** — no environment variables needed. Done!
+1. Go to [vercel.com/new](https://vercel.com/new) and import this repo.
+2. Click **Deploy** — no environment variables needed. Done!
 
 ### Netlify
 
 1. Go to [app.netlify.com](https://app.netlify.com) → **Add new site** → **Import an existing project**.
 2. Pick the repo. Build command `npm run build`, publish directory `.next` (Netlify auto-detects Next.js).
 3. Deploy.
-
-### GitHub Pages / static hosts
-
-This app uses Next.js server rendering, so it needs a Node host (Vercel, Netlify, Railway, Render, Fly.io...). Static export is not used.
 
 ## Project structure
 
